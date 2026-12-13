@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TORQUE GARAGE — профессиональное обслуживание и ремонт автомобилей. Диагностика, ТО, ремонт двигателя и подвески.">
+  <title>TORQUE GARAGE — Автосервис нового уровня</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="top-line">
+    <div class="container top-line-inner">
+      <span>АВТОСЕРВИС ПОЛНОГО ЦИКЛА</span>
+      <span>ПН–СБ: 09:00 — 21:00</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="#home" class="logo">
+        <span class="logo-icon">T</span>
+        <span>TORQUE<span class="orange">.</span><small>GARAGE</small></span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <nav class="nav-links">
+        <a href="#services">Услуги</a>
+        <a href="#about">О нас</a>
+        <a href="#works">Наши работы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <a href="#booking" class="nav-button">Записаться <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="eyebrow"><span class="pulse"></span> СЕРВИС, КОТОРОМУ ДОВЕРЯЮТ</div>
+
+        <h1>ТВОЙ АВТОМОБИЛЬ.<br>
+          <span>НАШ ПРИОРИТЕТ.</span>
+        </h1>
+
+        <p class="hero-description">
+          Профессиональный ремонт и обслуживание автомобилей.
+          Точная диагностика, опытные мастера и честный подход к каждому клиенту.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#booking" class="button button-orange">Записаться на сервис <span>↗</span></a>
+          <a href="#services" class="button button-outline">Наши услуги</a>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-stat">
+            <strong>10<span>+</span></strong>
+            <small>ЛЕТ ОПЫТА</small>
+          </div>
+          <div class="hero-stat">
+            <strong>2500<span>+</span></strong>
+            <small>ДОВОЛЬНЫХ КЛИЕНТОВ</small>
+          </div>
+          <div class="hero-stat">
+            <strong>100<span>%</span></strong>
+            <small>КОНТРОЛЬ КАЧЕСТВА</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-side-text">DRIVE WITH CONFIDENCE — 01 / 06</div>
+    </section>
+
+    <section class="ticker">
+      <div class="ticker-track">
+        <span>ДИАГНОСТИКА <b>✳</b> РЕМОНТ ДВИГАТЕЛЯ <b>✳</b> ТО <b>✳</b> ХОДОВАЯ ЧАСТЬ <b>✳</b> ЭЛЕКТРИКА <b>✳</b></span>
+        <span>ДИАГНОСТИКА <b>✳</b> РЕМОНТ ДВИГАТЕЛЯ <b>✳</b> ТО <b>✳</b> ХОДОВАЯ ЧАСТЬ <b>✳</b> ЭЛЕКТРИКА <b>✳</b></span>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <div class="eyebrow dark-eyebrow">01 / ЧТО МЫ ДЕЛАЕМ</div>
+            <h2>СЕРВИС<br><span>БЕЗ КОМПРОМИССОВ.</span></h2>
+          </div>
+          <p>От планового обслуживания до сложного ремонта. Решаем задачи любой сложности и возвращаем автомобилю уверенность на дороге.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <div class="service-number">01 / SERVICE</div>
+            <div class="service-icon">⌕</div>
+            <h3>КОМПЬЮТЕРНАЯ<br>ДИАГНОСТИКА</h3>
+            <p>Находим неисправности и проверяем основные системы автомобиля.</p>
+            <div class="service-bottom"><span>от 1 500 ₽</span><a href="#booking" aria-label="Записаться на диагностику">↗</a></div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-number">02 / ENGINE</div>
+            <div class="service-icon">⚙</div>
+            <h3>РЕМОНТ<br>ДВИГАТЕЛЯ</h3>
+            <p>Обслуживание, ремонт и восстановление работоспособности двигателя.</p>
+            <div class="service-bottom"><span>от 5 000 ₽</span><a href="#booking" aria-label="Записаться на ремонт двигателя">↗</a></div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-number">03 / SUSPENSION</div>
+            <div class="service-icon">⛭</div>
+            <h3>ХОДОВАЯ<br>ЧАСТЬ</h3>
+            <p>Проверка подвески, замена деталей и устранение посторонних шумов.</p>
+            <div class="service-bottom"><span>от 2 000 ₽</span><a href="#booking" aria-label="Записаться на ремонт ходовой">↗</a></div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-number">04 / MAINTENANCE</div>
+            <div class="service-icon">◉</div>
+            <h3>ТЕХНИЧЕСКОЕ<br>ОБСЛУЖИВАНИЕ</h3>
+            <p>Замена масла, фильтров и расходных материалов по регламенту.</p>
+            <div class="service-bottom"><span>от 2 500 ₽</span><a href="#booking" aria-label="Записаться на ТО">↗</a></div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-number">05 / ELECTRIC</div>
+            <div class="service-icon">ϟ</div>
+            <h3>АВТОЭЛЕКТРИКА</h3>
+            <p>Поиск неисправностей проводки, датчиков и электронных систем.</p>
+            <div class="service-bottom"><span>от 2 000 ₽</span><a href="#booking" aria-label="Записаться к автоэлектрику">↗</a></div>
+          </article>
+
+          <article class="service-card service-card-accent reveal">
+            <div class="service-number">06 / INDIVIDUAL</div>
+            <div class="service-icon">↗</div>
+            <h3>НЕ НАШЁЛ<br>НУЖНУЮ УСЛУГУ?</h3>
+            <p>Расскажи о проблеме — подберём решение и рассчитаем стоимость.</p>
+            <div class="service-bottom"><span>ОБСУДИМ ЗАДАЧУ</span><a href="#booking" aria-label="Обсудить ремонт">↗</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1100&q=85" alt="Мастерская автосервиса">
+          <div class="about-stamp"><strong>10+</strong><span>ЛЕТ<br>ОПЫТА</span></div>
+        </div>
+
+        <div class="about-content reveal">
+          <div class="eyebrow">02 / ПОЧЕМУ TORQUE</div>
+          <h2>МЫ ЗНАЕМ,<br>ЧТО <span>ВАЖНО</span><br>ДЛЯ ТЕБЯ.</h2>
+          <p>Автомобиль — это больше, чем средство передвижения. Поэтому мы уделяем внимание каждой детали: от первой диагностики до финальной проверки.</p>
+
+          <div class="feature-list">
+            <div class="feature"><span>01</span><div><h4>ПРОЗРАЧНАЯ СТОИМОСТЬ</h4><p>Согласовываем работы и стоимость до начала ремонта.</p></div></div>
+            <div class="feature"><span>02</span><div><h4>ОПЫТНЫЕ СПЕЦИАЛИСТЫ</h4><p>Работаем внимательно и соблюдаем технологию ремонта.</p></div></div>
+            <div class="feature"><span>03</span><div><h4>КОНТРОЛЬ КАЧЕСТВА</h4><p>Проверяем результат перед передачей автомобиля владельцу.</p></div></div>
+          </div>
+
+          <a href="#booking" class="text-link">ДОВЕРИТЬ НАМ СВОЙ АВТОМОБИЛЬ <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="works section" id="works">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <div class="eyebrow">03 / НАША РАБОТА</div>
+            <h2>ДЕЛО ГОВОРИТ<br><span>ЗА НАС.</span></h2>
+          </div>
+          <p>Внимание к деталям, аккуратность и профессиональный подход — в каждом проекте.</p>
+        </div>
+
+        <div class="work-grid">
+          <div class="work-item work-large reveal">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85" alt="Автомобиль после обслуживания">
+            <div class="work-caption"><span>01 / ДИАГНОСТИКА</span><strong>КОМПЛЕКСНАЯ ПРОВЕРКА</strong></div>
+          </div>
+          <div class="work-item reveal">
+            <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85" alt="Работа с двигателем">
+            <div class="work-caption"><span>02 / ДВИГАТЕЛЬ</span><strong>ТЕХНИЧЕСКОЕ ОБСЛУЖИВАНИЕ</strong></div>
+          </div>
+          <div class="work-item reveal">
+          <img src="img/avto-servis.png" alt="Автомобиль в автосервисе">
+            <div class="work-caption"><span>03 / СЕРВИС</span><strong>ПРОВЕРКА АВТОМОБИЛЯ</strong></div>
+          </div>
+        </div>
+        <p class="demo-note">Изображения в этой демонстрации — иллюстративные, не реальные фотографии выполненных заказов.</p>
+      </div>
+    </section>
+
+    <section class="process section">
+      <div class="container">
+        <div class="eyebrow">04 / ПРОСТО И ПОНЯТНО</div>
+        <h2>ОТ ЗАПИСИ<br>ДО <span>РЕЗУЛЬТАТА.</span></h2>
+
+        <div class="process-grid">
+          <div class="process-step reveal"><span>01</span><h3>ЗАЯВКА</h3><p>Оставляешь заявку на сайте или связываешься с нами.</p></div>
+          <div class="process-step reveal"><span>02</span><h3>ДИАГНОСТИКА</h3><p>Осматриваем автомобиль и определяем необходимый объём работ.</p></div>
+          <div class="process-step reveal"><span>03</span><h3>СОГЛАСОВАНИЕ</h3><p>Обсуждаем стоимость, сроки и согласовываем ремонт.</p></div>
+          <div class="process-step reveal"><span>04</span><h3>ГОТОВО</h3><p>Выполняем работы, проверяем результат и передаём автомобиль.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="container reviews-inner">
+        <div>
+          <div class="eyebrow">05 / МНЕНИЕ КЛИЕНТОВ</div>
+          <h2>ВАШЕ ДОВЕРИЕ —<br><span>НАША МОТИВАЦИЯ.</span></h2>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <blockquote>«Понравился подход: всё объяснили, согласовали стоимость, никаких неожиданных работ. Остался доволен обслуживанием».</blockquote>
+          <div class="review-author"><span class="review-avatar">А</span><div><strong>Александр</strong><small>Отзыв для демонстрации макета</small></div></div>
+        </div>
+      </div>
+      <div class="container"><p class="demo-note">Отзыв вымышленный — замените его реальным отзывом владельца автосервиса.</p></div>
+    </section>
+
+    <section class="booking section" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-copy reveal">
+          <div class="eyebrow">06 / ЗАПИСЬ НА СЕРВИС</div>
+          <h2>ТВОЙ АВТО<br><span>ЖДЁТ ЗАБОТЫ.</span></h2>
+          <p>Оставь заявку, и мы свяжемся с тобой для уточнения деталей и удобного времени визита.</p>
+          <div class="booking-contact"><span>ЕСТЬ ВОПРОСЫ?</span><a href="tel:+79990000000">+7 (999) 000-00-00</a></div>
+        </div>
+
+        <form class="booking-form reveal" id="bookingForm">
+          <div class="form-title">ЗАПИСАТЬСЯ НА ОБСЛУЖИВАНИЕ <span>↗</span></div>
+
+          <label for="name">ТВОЁ ИМЯ</label>
+          <input type="text" id="name" name="name" placeholder="Как к тебе обращаться?" required>
+
+          <label for="phone">НОМЕР ТЕЛЕФОНА</label>
+          <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+
+          <label for="car">АВТОМОБИЛЬ</label>
+          <input type="text" id="car" name="car" placeholder="Например, BMW 3 Series">
+
+          <label for="service">ВЫБЕРИ УСЛУГУ</label>
+          <select id="service" name="service" required>
+            <option value="" disabled selected>Что необходимо сделать?</option>
+            <option>Компьютерная диагностика</option>
+            <option>Ремонт двигателя</option>
+            <option>Ремонт ходовой части</option>
+            <option>Техническое обслуживание</option>
+            <option>Автоэлектрика</option>
+            <option>Другая услуга</option>
+          </select>
+
+          <button type="submit" class="button button-orange form-submit">ОТПРАВИТЬ ЗАЯВКУ <span>↗</span></button>
+          <small class="form-privacy">Нажимая кнопку, ты соглашаешься на обработку предоставленных данных.</small>
+          <p class="form-message" id="formMessage" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="contacts section" id="contacts">
+      <div class="container contacts-grid">
+        <div>
+          <div class="eyebrow">07 / МЫ НА СВЯЗИ</div>
+          <h2>ЗАЕЗЖАЙ.<br><span>МЫ ЖДЁМ.</span></h2>
+        </div>
+        <div class="contact-details">
+          <div><small>ТЕЛЕФОН</small><a href="tel:+79990000000">+7 (999) 000-00-00</a></div>
+          <div><small>АДРЕС</small><p>Укажите адрес автомастерской</p></div>
+          <div><small>ГРАФИК РАБОТЫ</small><p>Пн–Сб: 09:00 — 21:00<br>Вс: выходной</p></div>
+          <a href="#booking" class="button button-orange">ОСТАВИТЬ ЗАЯВКУ ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo"><span class="logo-icon">T</span><span>TORQUE<span class="orange">.</span><small>GARAGE</small></span></a>
+      <p>© 2026 TORQUE GARAGE. ДЕМОНСТРАЦИОННЫЙ ПРОЕКТ.</p>
+      <a href="#home" class="back-top">НАВЕРХ ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>
